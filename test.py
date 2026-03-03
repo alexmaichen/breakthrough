@@ -230,10 +230,11 @@ if __name__ == "__main__":
         white_binary: str = argv[1]
         black_binary: str = argv[2]
     else:
-        white: str = ""
-        black: str = ""
-        prefixpath: str = "C:\\Users\\alexm\\Desktop\\backup\\programming\\classwork\\game_ai\\breakthrough-2026\\Ludii\\bin\\"
-        ext: str = "" # set this to "" on Unix systems, ".exe" on Windows
+        white: str = "" # name of white player executable
+        black: str = "" # name of black player executable
+        prefixpath: str = "" # path to the folder where both executables are
+        ext: str = "" # set this to "" on Unix systems, ".exe" on Windows. can be any file you can run with "./"
+        
         white_binary: str = prefixpath + white + ext
         black_binary: str = prefixpath + black + ext
     
