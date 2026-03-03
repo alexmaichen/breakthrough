@@ -1,0 +1,5 @@
+Run the following in a shell (terminal):
+make
+sh makeJar.sh
+
+This should generate a .jar file to use with ludii.
